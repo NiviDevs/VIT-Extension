@@ -1,0 +1,5 @@
+# #0003 VTOP boxes, navigation buttons, and dense tables need consistent padding and rounded corners; user screenshot shows cramped dashboard and square controls.
+
+- 2026-10-29T17:03:58Z `issue`: VTOP boxes, navigation buttons, and dense tables need consistent padding and rounded corners; user screenshot shows cramped dashboard and square controls. [js/dashboard.js:29]
+- 2026-10-29T17:04:49Z `attempt`: Add shared manifest-loaded html/content.css with padded/rounded cards, panels, controls, dashboard table cells, and smaller mobile spacing. Use specific selectors to override existing dashboard rules without changing Gruvbox colors. [html/content.css:1] (partial)
+- 2026-10-29T17:05:16Z `fix`: Added html/content.css to both browser manifests: 14px card/panel corners, padded headers/bodies/table cells, 8px rounded buttons/form controls, and compact mobile spacing. Preserves Gruvbox colors and reserves space for select arrows and alert close controls. Both builds and git diff --check pass; live browser appearance unverified. [html/content.css:1]

@@ -1,0 +1,5 @@
+# #0004 Navbar mega-menu entries remain cramped, square, and clipped in screenshot. Identify VTOP menu markup before adding scoped spacing, rounding, wrapping, and theme-aware hover styles.
+
+- 2026-10-29T17:07:56Z `issue`: Navbar mega-menu entries remain cramped, square, and clipped in screenshot. Identify VTOP menu markup before adding scoped spacing, rounding, wrapping, and theme-aware hover styles. [html/content.css:1]
+- 2026-10-29T17:11:16Z `attempt`: Style existing data-url navigation anchors and Bootstrap dropdowns with wrapped labels, 8px rounded entries, 12px rounded menus, column gutters, and Gruvbox hover/focus colors. Add navbar breathing room without replacing handlers or menu positioning. [html/content.css:67] (partial)
+- 2026-10-29T17:11:36Z `fix`: Navbar and dropdown styles now add spacing, rounded menus/entries, wrapped navigation labels, column gutters, and warm Gruvbox hover/focus states. Original data-url links, handlers, and Bootstrap positioning remain intact. node --check js/navbar.js, both browser builds, and git diff --check pass. Authenticated menu appearance remains unverified; public VTOP HTML returns 403. [html/content.css:67]
